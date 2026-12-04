@@ -1,4 +1,10 @@
-返回[钦礼点网](http://www.qinli.net)，访问[wiki](https://gitee.com/chenqinli/www.qinli.net/wikis/Home)。
+返回[钦礼点网](http://www.qinli.net)，
+[log2021](./log2021.md)
+[log2022](./log2022.md)
+[log2023](./log2023.md)
+[log2024](./log2024.md)
+[log2025](./log2025.md)
+[log2026](./log2026.md)。
 
 # 使用github仓库作为主仓库发布信息用。但最新的版本保存在gitee仓库。
 
@@ -11,3 +17,4 @@
 ## 数据公开
 
 此仓库里的所有数据都是公开的，涉及任何第三方的不宜公开的东西，都要注意做特殊处理。
+
